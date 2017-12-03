@@ -12,4 +12,7 @@ It's not Manchester coding, but something along the lines of: a bit consists of 
 * one high + one short = 0b0 
 * one high + one long = 0b1
 
-A sequence is about 46bits long and is repeated 3 times before the sync
+A sequence is about 46bits long and is repeated 3 times before the sync.
+
+Using the analysis.py tool from the repo on the CSV dump from the logic analyzer(temp_23_6.csv) the sequence decodes as follows:
+> 0010111111000010001001000001111100100111011010
