@@ -15,4 +15,7 @@ It's not Manchester coding, but something along the lines of: a bit consists of 
 A sequence is about 46bits long and is repeated 3 times before the sync.
 
 Using the analysis.py tool from the repo on the CSV dump from the logic analyzer(temp_23_6.csv) the sequence decodes as follows:
-> 0010111111000010001001000001111100100111011010
+
+    0010111111000010001001000001111100100111011010
+    001011111 1000010 001001000 0011 1110 0100 111011010
+    PPPPPPPPP CCCCCCC PPPPPPPPP TTTT TTTT TTTT SSSSSSSSS
